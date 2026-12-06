@@ -48,7 +48,7 @@ Hilldale Undergraduate Research Fellowship  —  UW-Madison
     type: 'file',
     content: `Role:    Project Intern
 Company: RBC (Royal Bank of Canada)
-Period:  Jun 2025 – Aug 2025  [Active]
+Period:  Jun 2025 – Aug 2025  [Completed]
 
 Overview:
   Working on an AI-assisted research analyst tool that integrates
